@@ -1,0 +1,23 @@
+BS FITNESS - GUIA SIMPLE PARA VS CODE
+
+1. Extraia o ZIP e abra a pasta BS-Fitness no Visual Studio Code.
+2. Abra index.html com Live Server ou no navegador.
+3. Na pagina inicial: Seg a Sab = treinos padrao; Semana Surpresa = nova ficha.
+4. Clique em Semana Surpresa para escolher o dia e ver fotos, series, reps e descanso.
+5. Copie suas fotos para a pasta imagens/ com os nomes em imagens/NOMES-DAS-FOTOS.txt.
+6. Coloque o logo original como imagens/logoBS.png.
+
+ARQUIVOS PRINCIPAIS:
+- index.html = pagina inicial
+- style.css = visual global de todas as paginas
+- menu.js = menu hamburguer em todas as paginas
+- semana-surpresa.html = selecao dos dias da semana surpresa
+- treinos/ = seis paginas da ficha padrao
+- surpresa/ = seis paginas da nova ficha, com descansos
+- galerias.css = cards com fotos nas duas fichas
+- dietas.html, dicas.html, objetivos.html, shop.html = secoes do menu
+
+IMPORTANTE:
+As fotos e o logo original nao estavam disponiveis para montar este pacote; todas as estrututras ja apontam para os arquivos que voce vai adicionar. Quando faltar uma foto, o card exibira um aviso.
+Videos e uma secao provisoria. Shop e um catalogo informativo sem compras. Barras e conquistas dos Objetivos sao apenas exemplos, sem armazenamento.
+Os treinos e as sugestoes de alimentacao reproduzem o conteudo discutido; avalie as rotinas com profissionais qualificados antes de uso individual.
