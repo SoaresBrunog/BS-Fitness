@@ -1,0 +1,23 @@
+{
+  "name": "BS Fitness",
+  "short_name": "BS Fitness",
+  "description": "Treinos, dietas, dicas e objetivos fitness.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0D0D12",
+  "theme_color": "#7C3AED",
+  "icons": [
+    {
+      "src": "imagens/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "imagens/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
